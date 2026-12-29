@@ -1,0 +1,17 @@
+{
+ "name": "fus4_cmt",
+ "group": "P4_FUSION3D",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the wrong-frame reference + 0.05",
+ "metric": "val mAP (3 classes, centre distance < 1 m)",
+ "value": 0.0039,
+ "chance": 0.0005,
+ "first10_loss": 2.69271,
+ "last10_loss": 1.22485,
+ "gpu_h": 0.15,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 22:14",
+ "notes": "CMT (Yan et al. 2023): bird's-eye-view and image tokens with 3D coordinate encodings in one global cross-attention, anchor point queries; class AP [0.005, 0.007, 0.0]; with the image of another frame 0.0007; 10000 steps, batch 8; LiDAR only, same steps 0.8284 [0.933, 0.802, 0.75] (information, not part of the verdict); peak VRAM 2.3 GiB; seed 777"
+}
